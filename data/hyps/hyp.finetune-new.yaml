@@ -1,0 +1,35 @@
+# YOLOv5 Hyperparameter Evolution Results
+# Best generation: 101
+# Last generation: 148
+#    metrics/precision,       metrics/recall,      metrics/mAP_0.5, metrics/mAP_0.5:0.95,         val/box_loss,         val/obj_loss,         val/cls_loss
+#              0.81086,              0.80859,              0.86019,              0.61319,              0.02329,             0.018422,            0.0034974
+
+lr0: 0.001
+lrf: 0.1
+momentum: 0.937
+weight_decay: 0.0005
+warmup_epochs: 3.0
+warmup_momentum: 0.8
+warmup_bias_lr: 0.1
+box: 0.05
+cls: 0.3
+cls_pw: 1.0
+obj: 0.7
+obj_pw: 1.0
+iou_t: 0.2
+anchor_t: 4.0
+fl_gamma: 0.0
+hsv_h: 0.037626
+hsv_s: 0.68612
+hsv_v: 0.35332
+degrees: 0.0
+translate: 0.091107
+scale: 0.5
+shear: 0.0
+perspective: 0.0
+flipud: 0.0
+fliplr: 0.43966
+mosaic: 1.0
+mixup: 0.17637
+copy_paste: 0.0
+anchors: 3.0
